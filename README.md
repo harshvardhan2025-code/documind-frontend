@@ -51,8 +51,8 @@ It should be available at http://127.0.0.1:8000.
 ### 2. Install and run the frontend
 
 ```bash
-git clone <your-repo-url> pdf-rag-chatbot
-cd pdf-rag-chatbot
+git clone https://github.com/harshvardhan2025-code/documind-frontend.git
+cd documind-frontend
 uv sync
 cp .env.example .env
 uv run streamlit run app.py
